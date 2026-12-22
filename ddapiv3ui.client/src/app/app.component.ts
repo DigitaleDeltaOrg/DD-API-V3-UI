@@ -25,7 +25,7 @@ export class AppComponent implements OnInit, OnDestroy {
   metaData!: CsdlProperty[];
 
   baseUrl: string = '';
-  apiKey: string = 'xxxxxxxx';
+  apiKey: string = '';
   showApiKey = false;
   endPoint!: EndPoint;
   coordinateSystems: any[] = [
